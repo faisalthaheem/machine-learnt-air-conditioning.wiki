@@ -1,0 +1,1 @@
+To quickly setup the system using docker, follow these steps
