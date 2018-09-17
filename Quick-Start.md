@@ -42,4 +42,6 @@ faisalthaheem/lt-rest:1.0
 
 For the sake of demo you can use the built apk which ships as part of this repository or compile your own. The compiled binary is available at https://github.com/faisalthaheem/machine-learnt-air-conditioning/tree/master/ac-sharp-controller/ac-sharp-controller/bin/Android/Debug
 
+Or if you would like to compile the application yourself you can install ionic framework and android sdk to compile.
+
 At this stage all necessary software is up and running, [proceed to building the hardware modules](https://github.com/faisalthaheem/machine-learnt-air-conditioning/wiki/Hardware-Setup) and switch them on once ready to let the system start learning
