@@ -30,7 +30,7 @@ click on the hamburger icon. We are going to import some modules before we can i
 4. issue the following command to launch the learning and inferring process container
 ```
 docker run -d -p 5000:5000 --name ltrest \
--e mongodbhost=192.168.100.100 \
+-e mongodbhost=127.0.0.1 \
 --restart unless-stopped \
 faisalthaheem/lt-rest:1.0
 ```
